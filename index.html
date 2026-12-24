@@ -1,133 +1,139 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Étudiant en Génie Logiciel</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d'Oumaima Jabloun, ingénieure en génie logiciel spécialisée en développement backend et intégration de solutions IA.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Oumaima Jabloun | Ingénieure en génie logiciel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="Accueil"><span class="brand-mark">OJ</span><span>Oumaima Jabloun</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="main-nav">
+      <a href="#accueil" class="nav-link active">Accueil</a>
+      <a href="#profil" class="nav-link">À propos</a>
+      <a href="#competences" class="nav-link">Compétences</a>
+      <a href="#experiences" class="nav-link">Expériences</a>
+      <a href="#projets" class="nav-link">Projets</a>
+      <a href="#formation" class="nav-link">Formation</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Changer le thème" title="Changer le thème">☼</button>
+  </header>
 
-    <!-- Sidebar -->
-    <aside class="sidebar">
-        <h2>Navigation</h2>
-        <ul>
-            <li><a href="#accueil" class="nav-link active">🏠 Accueil</a></li>
-            <li><a href="#profil" class="nav-link">👨‍💻 Profil</a></li>
-            <li><a href="#competences" class="nav-link">🛠️ Compétences</a></li>
-            <li><a href="#realisations" class="nav-link">📊 Réalisations</a></li>
-            <li><a href="#contact" class="nav-link">📬 Contact</a></li>
-            <li><a href="#cv" class="nav-link">📄 CV</a></li>
-        </ul>
-        <button id="toggle-dark">🌙 Dark Mode</button>
-    </aside>
-
-    <!-- Main content -->
-    <main>
-        <!-- Accueil -->
-        <section id="accueil" class="fade-in">
-            <h1>🚀 Portfolio - Ingénieur en Génie Logiciel</h1>
-            <p>Étudiant en Génie Logiciel | Développeur Full-Stack </p>
-        </section>
-
-        <!-- Profil Technique -->
-        <section id="profil" class="fade-in">
-            <h2>Profil Technique</h2>
-            <ul>
-                <li>Développement Web : Django, PHP</li>
-                <li>Administration Linux : Ubuntu, Kali</li>
-                <li>Intégration IA légère pour prévision et analyse</li>
-            </ul>
-        </section>
-
-        <!-- Compétences -->
-        <section id="competences" class="fade-in">
-            <h2>🛠️ Stack & Compétences</h2>
-            <div class="skills">
-                <div><h3>Langages</h3><p>Python | PHP | JS</p></div>
-                <div><h3>Bases de données</h3><p>MySQL | PostgreSQL | SQLite</p></div>
-                <div><h3>Frameworks</h3><p>Django | Flask | Streamlit</p></div>
-                <div><h3>Data Science</h3><p>Pandas | NumPy | Scikit-learn</p></div>
-                <div><h3>DevOps</h3><p>Docker | Git/GitHub | CI/CD</p></div>
-            </div>
-        </section>
-
-        <!-- Réalisations -->
-        <!-- Réalisations -->
-<section id="realisations" class="fade-in">
-    <h2>📊 Réalisations</h2>
-    <div class="projects">
-
-        <!-- Projet 1 -->
-        <div class="project-card">
-            <div class="project-media">
-                <img src="assets/bi/vet.png" alt="PharmaInsight">
-            </div>
-            <div class="project-overlay">
-                <h3>🐾 Système Réservation Vétérinaire</h3>
-                <p>Application web complète : prise de RDV, dossiers médicaux, export PDF.</p>
-                <button class="open-modal" data-type="video" data-src="assets/vedio_vet.mp4">Voir Vidéo</button>
-                <a href="https://github.com/jablounomaima/reservation-avec-Django" target="_blank" class="btn-github">Voir sur GitHub</a>
-            </div>
+  <main>
+    <section class="hero section-wrap" id="accueil">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> Disponible pour de nouvelles opportunités</p>
+        <p class="intro-label">Bonjour, je suis</p>
+        <h1>Oumaima <span>Jabloun</span></h1>
+        <h2>Ingénieure en génie logiciel</h2>
+        <p class="hero-description">Je conçois des applications web et des API robustes, avec un intérêt particulier pour le développement backend et l'intégration de solutions d'intelligence artificielle.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projets">Découvrir mes projets <span>↗</span></a>
+          <a class="btn btn-secondary" href="assets/cv.pdf" download="CV_Oumaima_Jabloun.pdf">Télécharger mon CV ↓</a>
         </div>
-
-        <!-- Projet 2 -->
-        <div class="project-card">
-            <div class="project-media">
-                <img src="assets/bi/3.png" alt="PharmaInsight">
-            </div>
-            <div class="project-overlay">
-                <h3>PharmaInsight (dataset aléatoire)</h3>
-                <p>Dashboard analytique Streamlit : prévisions ventes, recommandations.</p>
-                
-                <button class="open-modal" data-type="images" data-src="assets/bi/3.png,assets/bi/4.png,assets/bi/5.png,assets/bi/6.png,assets/bi/7.png">Voir Captures</button>
-                <a href="https://github.com/jablounomaima/pharmacieBI" target="_blank" class="btn-github">Voir sur GitHub </a>
-            
-            </div>
+        <div class="social-links">
+          <a href="https://github.com/jablounomaima" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/jabloune-oumayma/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="mailto:jabloun.omaima5102000@gmail.com">Email ↗</a>
         </div>
-
-          <!-- Projet 3 (exemple supplémentaire) -->
-
-        <div class="project-card">
-            <div class="project-media">
-                <img src="assets/bi/chatbot.png" alt="chatbot">
-            </div>
-            <div class="project-overlay">
-                <h3>Chatbot Générateur de Fiches de Poste</h3>
-                <p>Chatbot Générateur de Fiches de Poste :C'est un chatbot qui aide les utilisateurs à créer automatiquement des fiches de poste en posant quelques questions ou en fournissant des informations de base sur le poste</p>
-                <button class="open-modal" data-type="video" data-src="assets/chatbot.mp4">Voir Vidéo</button>
-               
-                <a href=" https://github.com/jablounomaima/chatbot-specialise" target="_blank" class="btn-github">Voir sur GitHub </a>
-
-            </div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Illustration du développement logiciel">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-bar"><i></i><i></i><i></i><span>backend.py</span></div>
+          <div class="code-lines">
+            <p><b>01</b> <span class="code-purple">class</span> <span class="code-green">Developer</span>:</p>
+            <p><b>02</b> &nbsp;&nbsp;name = <span class="code-yellow">"Oumaima"</span></p>
+            <p><b>03</b> &nbsp;&nbsp;focus = [</p>
+            <p><b>04</b> &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-yellow">"Backend"</span>,</p>
+            <p><b>05</b> &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-yellow">"APIs REST"</span>,</p>
+            <p><b>06</b> &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-yellow">"AI Integration"</span></p>
+            <p><b>07</b> &nbsp;&nbsp;]</p>
+            <p><b>08</b> &nbsp;&nbsp;<span class="code-purple">def</span> <span class="code-green">build</span>(self):</p>
+            <p><b>09</b> &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-purple">return</span> <span class="code-yellow">"useful solutions"</span></p>
+          </div>
         </div>
-      
+        <div class="floating-tag tag-python">Python</div>
+        <div class="floating-tag tag-java">Java</div>
+        <div class="floating-tag tag-api">REST API</div>
+      </div>
+      <a class="scroll-hint" href="#profil">Défiler pour découvrir <span>↓</span></a>
+    </section>
 
-    </div>
-</section>
+    <section class="section-wrap section-block" id="profil">
+      <div class="section-heading reveal"><p class="eyebrow">01 / À PROPOS</p><h2>Construire des solutions <span>utiles et fiables.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Ingénieure en génie logiciel récemment diplômée, je suis spécialisée dans le développement backend et la création d'API REST. J'ai travaillé sur des applications web avec Python, Flask, Django et Spring Boot.</p>
+          <p>J'aime transformer les besoins métier en fonctionnalités claires, concevoir des services fiables et explorer l'intégration de l'intelligence artificielle dans les applications.</p>
+        </div>
+        <div class="about-facts reveal">
+          <div class="fact"><strong>2026</strong><span>Diplôme d'ingénieur</span></div>
+          <div class="fact"><strong>Backend</strong><span>Orientation principale</span></div>
+          <div class="fact"><strong>Tunisie</strong><span>Localisation</span></div>
+        </div>
+      </div>
+    </section>
 
+    <section class="section-wrap section-block" id="competences">
+      <div class="section-heading reveal"><p class="eyebrow">02 / COMPÉTENCES</p><h2>Ma boîte à <span>outils.</span></h2><p class="section-subtitle">Les technologies et outils utilisés dans mes projets.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Langages</h3><p>Python · Java · SQL · JavaScript · TypeScript · PHP</p></article>
+        <article class="skill-card reveal"><div class="skill-icon">⚙</div><h3>Backend & API</h3><p>Spring Boot · Flask · Django · FastAPI · API REST</p></article>
+        <article class="skill-card reveal"><div class="skill-icon">▤</div><h3>Frontend</h3><p>Angular · HTML · CSS</p></article>
+        <article class="skill-card reveal"><div class="skill-icon">◈</div><h3>Bases de données</h3><p>MySQL · PostgreSQL · SQLite</p></article>
+        <article class="skill-card reveal"><div class="skill-icon">⬡</div><h3>Sécurité & outils</h3><p>Keycloak · JWT · Git · GitHub · Linux</p></article>
+        <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>IA & Data</h3><p>NLP · bases du machine learning · intégration d'API IA · Pandas · NumPy · Scikit-learn</p></article>
+      </div>
+    </section>
 
-        <!-- Contact -->
-        <section id="contact" class="fade-in">
-            <h2>📬 Contact</h2>
-            <p>Email : jabloun.omaima5102000@gmail.com</p>
-            <p>LinkedIn : <a href="https://www.linkedin.com/in/jabloune-oumayma-b064aa355/">LinkedIn</a></p>
-            <p>GitHub : <a href="https://github.com/jablounomaima">GitHub</a></p>
-        </section>
+    <section class="section-wrap section-block" id="experiences">
+      <div class="section-heading reveal"><p class="eyebrow">03 / PARCOURS</p><h2>Expériences <span>professionnelles.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><div class="timeline-date">2026</div><div class="timeline-content"><h3>Projet de fin d'études — BNA</h3><p class="timeline-subtitle">Système de gestion des contentieux bancaires</p><ul><li>Conception et développement d'une application web de gestion des dossiers contentieux bancaires.</li><li>Développement d'API REST avec Spring Boot, interface Angular et base de données MySQL.</li><li>Authentification avec Keycloak et JWT, workflows de validation et notifications en temps réel.</li><li>Développement d'un prototype indépendant d'assistant IA avec Flask.</li></ul><div class="chips"><span>Spring Boot</span><span>Angular</span><span>MySQL</span><span>Keycloak</span><span>Flask</span></div></div></article>
+        <article class="timeline-item reveal"><div class="timeline-date">2026</div><div class="timeline-content"><h3>Développeuse d'applications — Cabinet vétérinaire</h3><p class="timeline-subtitle">Applications de gestion vétérinaire</p><ul><li>Développement de CAPETS, une application desktop de gestion des stocks.</li><li>Développement d'une application avec Python et Flask pour gérer les clients, les animaux, les rappels, les notifications et la génération d'ordonnances.</li></ul><div class="chips"><span>Python</span><span>Flask</span><span>CustomTkinter</span><span>SQLite</span></div></div></article>
+        <article class="timeline-item reveal"><div class="timeline-date">2025</div><div class="timeline-content"><h3>Stage — CAPETS / Pharmavie</h3><p class="timeline-subtitle">Application web de gestion des rendez-vous</p><ul><li>Développement d'une application web de gestion des rendez-vous avec Python et Django.</li></ul><div class="chips"><span>Python</span><span>Django</span></div></div></article>
+        <article class="timeline-item reveal"><div class="timeline-date">2022</div><div class="timeline-content"><h3>Stage — Lycée</h3><p class="timeline-subtitle">Plateforme et jeux éducatifs</p><ul><li>Utilisation de Moodle et développement de jeux éducatifs avec Unity et C#.</li></ul><div class="chips"><span>Moodle</span><span>Unity</span><span>C#</span></div></div></article>
+        <article class="timeline-item reveal"><div class="timeline-date">2021</div><div class="timeline-content"><h3>Stage de perfectionnement — CGI Studio</h3><p class="timeline-subtitle">Développement de jeux 3D avec Unity et Blender.</p></div></article>
+        <article class="timeline-item reveal"><div class="timeline-date">2020</div><div class="timeline-content"><h3>Stage — BNA</h3><p class="timeline-subtitle">Découverte du milieu bancaire et gestion documentaire.</p></div></article>
+      </div>
+    </section>
 
-        <!-- CV -->
-        <section id="cv" class="fade-in">
-            <h2>📄 Télécharger mon CV</h2>
-            <a href="assets/cv.pdf" download="CV_Oumaima.pdf" class="btn">Télécharger CV</a>
-        </section>
-    </main>
+    <section class="section-wrap section-block" id="projets">
+      <div class="section-heading reveal"><p class="eyebrow">04 / PORTFOLIO</p><h2>Quelques projets <span>sélectionnés.</span></h2><p class="section-subtitle">Des applications réalisées ou en cours de conception.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured reveal"><div class="project-art art-bna"><span class="art-label">BNA / PFE</span><div class="art-symbol">⚖</div><div class="art-caption">Gestion des contentieux bancaires</div></div><div class="project-body"><div class="project-meta"><span>Application web</span><span>2026</span></div><h3>Gestion des contentieux bancaires</h3><p>Application de suivi des dossiers contentieux, gestion des missions et workflows de validation, avec authentification sécurisée et notifications en temps réel.</p><div class="chips"><span>Spring Boot</span><span>Angular</span><span>MySQL</span><span>Keycloak</span><span>Flask</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art art-vet"><span class="art-label">APPLICATION DESKTOP</span><div class="art-symbol">✚</div><div class="art-caption">CAPETS · Gestion de stock vétérinaire</div></div><div class="project-body"><div class="project-meta"><span>Application desktop</span><span>2026</span></div><h3>CAPETS — Gestion de stock</h3><p>Application de gestion des stocks vétérinaires développée pour faciliter le suivi des produits et des mouvements de stock.</p><div class="chips"><span>Python</span><span>CustomTkinter</span><span>SQLite</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art art-bi"><span class="art-label">BUSINESS INTELLIGENCE</span><div class="art-symbol">▥</div><div class="art-caption">Pharmavie · Tableau de bord BI</div></div><div class="project-body"><div class="project-meta"><span>Dashboard BI</span><span>2025</span></div><h3>Pharmavie BI</h3><p>Tableau de bord interactif pour analyser les ventes, suivre les indicateurs de performance et visualiser les alertes de stock.</p><div class="chips"><span>Streamlit</span><span>Python</span><span>Pandas</span><span>Plotly</span></div><a class="text-link" href="https://github.com/jablounomaima/pharmacieBI" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub ↗</a></div></article>
+        <article class="project-card reveal"><div class="project-art art-job"><span class="art-label">EN COURS</span><div class="art-symbol">◎</div><div class="art-caption">JobRadar AI · Recherche d'emploi</div></div><div class="project-body"><div class="project-meta"><span>Projet personnel</span><span>En cours</span></div><h3>JobRadar AI</h3><p>Concept de plateforme de recherche d'emploi avec analyse des CV, score de compatibilité et alertes personnalisées.</p><div class="chips"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Scikit-learn</span><span>PyTorch</span></div><p class="project-note">Technologies envisagées pour le projet.</p></div></article>
+        <article class="project-card reveal"><div class="project-art art-chat"><span class="art-label">CHATBOT</span><div class="art-symbol">✧</div><div class="art-caption">Générateur de fiches de poste</div></div><div class="project-body"><div class="project-meta"><span>Application IA</span><span>Projet réalisé</span></div><h3>Chatbot générateur de fiches de poste</h3><p>Chatbot qui aide à générer des fiches de poste à partir des informations fournies par l'utilisateur.</p><a class="text-link" href="https://github.com/jablounomaima/chatbot-specialise" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub ↗</a></div></article>
+        <article class="project-card reveal"><div class="project-art art-car"><span class="art-label">APPLICATION WEB</span><div class="art-symbol">↗</div><div class="art-caption">Réservation de voitures</div></div><div class="project-body"><div class="project-meta"><span>Projet web</span><span>Projet réalisé</span></div><h3>Site web de réservation de voitures</h3><p>Application web pour consulter les voitures disponibles et gérer les réservations.</p><div class="chips"><span>PHP</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art art-django"><span class="art-label">APPLICATION WEB</span><div class="art-symbol">＋</div><div class="art-caption">Rendez-vous vétérinaires</div></div><div class="project-body"><div class="project-meta"><span>Application web</span><span>2025</span></div><h3>Gestion des rendez-vous vétérinaires</h3><p>Application web de prise et de gestion des rendez-vous développée pendant le stage CAPETS / Pharmavie.</p><div class="chips"><span>Python</span><span>Django</span></div><a class="text-link" href="https://github.com/jablounomaima/reservation-avec-Django" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub ↗</a></div></article>
+      </div>
+    </section>
 
-    <!-- Modal -->
-    <div id="modal" class="modal">
-        <span id="modal-close">&times;</span>
-        <div class="modal-inner"></div>
-    </div>
+    <section class="section-wrap section-block" id="formation">
+      <div class="section-heading reveal"><p class="eyebrow">05 / FORMATION</p><h2>Mon parcours <span>académique.</span></h2></div>
+      <div class="education-grid">
+        <article class="education-card reveal"><span class="education-year">2024 — 2026</span><h3>Diplôme d'ingénieur en génie logiciel</h3><p>TEK-UP · Tunis, Tunisie</p></article>
+        <article class="education-card reveal"><span class="education-year">2020 — 2022</span><h3>Formation en informatique</h3><p>ISET Kélibia · Tunisie</p></article>
+      </div>
+      <div class="languages reveal"><h3>Langues</h3><div><span>Arabe</span><span>Français</span><span>Anglais</span></div></div>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner reveal"><p class="eyebrow">06 / CONTACT</p><h2>Un projet ou une opportunité ?<br><span>Échangeons ensemble.</span></h2><p>Je suis ouverte aux opportunités en développement backend et logiciel.</p><a class="btn btn-primary" href="mailto:jabloun.omaima5102000@gmail.com">Me contacter par email ↗</a><div class="contact-details"><a href="tel:+21696747806">+216 96 747 806</a><a href="https://www.linkedin.com/in/jabloune-oumayma/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/jablounomaima" target="_blank" rel="noopener noreferrer">GitHub</a><span>Tunisie</span></div></div>
+    </section>
+  </main>
+  <footer><div class="section-wrap"><span>© <span id="year"></span> Oumaima Jabloun</span><span>Conçu avec passion · HTML, CSS & JavaScript</span><a href="#accueil">Retour en haut ↑</a></div></footer>
+  <script src="script.js"></script>
 </body>
 </html>
